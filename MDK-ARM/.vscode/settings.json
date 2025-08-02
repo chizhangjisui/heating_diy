@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "xutility": "c",
+        "user_main.h": "c",
+        "stdio.h": "c",
+        "cmsis_os.h": "c",
+        "main.h": "c",
+        "stm32f4xx_hal.h": "c",
+        "xmemory": "c",
+        "lcd.h": "c",
+        "bsp_heating.h": "c",
+        "key.h": "c",
+        "tim.h": "c",
+        "lvgl.h": "c",
+        "lv_conf.h": "c",
+        "gui_start.h": "c"
+    }
+}
