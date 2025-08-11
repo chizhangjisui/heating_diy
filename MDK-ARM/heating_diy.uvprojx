@@ -340,7 +340,7 @@
               <MiscControls>--no-multibyte-chars</MiscControls>
               <Define>USE_HAL_DRIVER,STM32F401xC,LV_CONF_INCLUDE_SIMPLE</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../User/Main;../User/BSP;../User/LVGL;../User/LVGL/port;..\User\GUI_APP\GUI_Page;..\User\GUI_APP\GUI_Start</IncludePath>
+              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../User/Main;../User/BSP;../User/LVGL;../User/LVGL/port;../User/GUI_APP/GUI_Page;../User/GUI_APP/GUI_Start;../GUI_APP/DATA</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -1764,6 +1764,21 @@
               <FileName>GUI_Start.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\GUI_APP\GUI_Start\GUI_Start.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>GUI_APP/DATA</GroupName>
+          <Files>
+            <File>
+              <FileName>GUI_MainPage_Data.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\GUI_APP\DATA\GUI_MainPage_Data.c</FilePath>
+            </File>
+            <File>
+              <FileName>GUI_MainPage_Data.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\GUI_APP\DATA\GUI_MainPage_Data.h</FilePath>
             </File>
           </Files>
         </Group>

@@ -13,6 +13,26 @@
         "tim.h": "c",
         "lvgl.h": "c",
         "lv_conf.h": "c",
-        "gui_start.h": "c"
+        "gui_start.h": "c",
+        "adc.h": "c",
+        "*.rh": "c",
+        "atomic": "c",
+        "compare": "c",
+        "memory": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "vector": "c",
+        "xstring": "c",
+        "math.h": "c",
+        "mainpage.c": "cpp",
+        "gui_mainpage_data.h": "c",
+        "mainpage.h": "c",
+        "string.h": "c",
+        "lv_spinbox.h": "c",
+        "lv_assert.h": "c",
+        "iosfwd": "cpp",
+        "string": "cpp",
+        "xtr1common": "c"
     }
 }

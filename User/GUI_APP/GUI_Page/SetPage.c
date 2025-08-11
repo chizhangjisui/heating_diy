@@ -45,17 +45,17 @@ void SetDValue(uint16_t value){
 
 void SetPageEcoderCW(){
     if(ecoderMode == SETPAGE_ECPDERMODE_SELECT){
-        SetPage_NextOption();
+        SetPage_PreOption();
     }else if(ecoderMode == SETPAGE_ECODERMODE_EDIT){
-        SetPage_IncreaseSelectValue();
+        SetPage_DecreaseSelectValue();
     }
 }
 
 void SetPageEcoderCCW(){
     if(ecoderMode == SETPAGE_ECPDERMODE_SELECT){
-        SetPage_PreOption();
+        SetPage_NextOption();
     }else if(ecoderMode == SETPAGE_ECODERMODE_EDIT){
-        SetPage_DecreaseSelectValue();
+        SetPage_IncreaseSelectValue();
     }
 }
 

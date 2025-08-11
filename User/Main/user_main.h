@@ -12,6 +12,7 @@
 #include "lv_port_disp_template.h"
 #include "lv_port_indev_template.h"
 #include "GUI_Start.h"
+#include "GUI_MainPage_Data.h"
 
 void user_main(void);
 

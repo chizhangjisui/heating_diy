@@ -17,6 +17,7 @@
   */
 #include <stdio.h>
 #include "user_main.h"
+#include "bsp_Heating.h"
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
@@ -100,6 +101,7 @@ int main(void)
   MX_SPI1_Init();
   MX_TIM4_Init();
   MX_USART1_UART_Init();
+  MX_TIM1_Init();
   /* USER CODE BEGIN 2 */
   printf("start!!");
   user_main();
@@ -192,7 +194,9 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
     HAL_IncTick();
   }
   /* USER CODE BEGIN Callback 1 */
-
+  if(htim->Instance == htim1.Instance){
+    Heating_PID();
+  }
   /* USER CODE END Callback 1 */
 }
 

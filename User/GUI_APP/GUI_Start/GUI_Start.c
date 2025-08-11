@@ -29,7 +29,6 @@ uint8_t GUI_GetCurrentPage(void){
 
 void MainPage_EventCb(lv_event_t * e){
     uint32_t key = *((uint32_t *)lv_event_get_param(e));
-    printf("Key!!!:%d\n",key);
     // 打印按下的键
     if(CurrentPage == PAGE_MAIN){
         if(key == PRESS_KEY1){
@@ -39,6 +38,10 @@ void MainPage_EventCb(lv_event_t * e){
             MainPage_DecreaseSVValue();
         }else if(key == PRESS_ENCODE_CCW){
             MainPage_IncreaseSVValue();
+        }else if(key == PRESS_KEY3){
+            MainPage_MoveSelect();
+        }else if(key == PRESS_KEY2){
+            MainPage_ToggleHeatingState();
         }
     }else{
         if(key == PRESS_KEY1){
@@ -63,10 +66,10 @@ void GUI_Start(){
     SetPage = createSetPage(AppGUI);
     MainPage =  createMainPage(AppGUI);
 
-    // indev_group = lv_group_create();
-    // GUI_IndevGroup_Add_Obj(MainPage);
-    // GUI_IndevGroup_Add_Obj(SetPage);
-    // lv_obj_add_event_cb(MainPage,MainPage_EventCb,LV_EVENT_KEY,NULL);
+    indev_group = lv_group_create();
+    GUI_IndevGroup_Add_Obj(MainPage);
+    GUI_IndevGroup_Add_Obj(SetPage);
+    lv_obj_add_event_cb(MainPage,MainPage_EventCb,LV_EVENT_KEY,NULL);
 }
 
 static void ShowPage(uint8_t Page){

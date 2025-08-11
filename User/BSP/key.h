@@ -15,8 +15,18 @@
 #define ECODECCW_GPIO_PORT GPIOC
 #define ECODECCW_GPIO_PIN GPIO_PIN_7
 
+#define KEY_STATE_PRESSED 2    //按钮按下
+#define KEY_STATE_RELEASED 1    //按钮释放
+#define KEY_STATE_IDLE 0        //按钮空闲
+
+#define KEY1 1
+#define KEY2 2
+#define KEY3 3
+#define ENCODER_CW 4
+#define ENCODER_CCW 5
+
 void Key_Init(void);
-uint8_t Key_Scan(void);
-int16_t Ecoder_get(void);
+void Key_Scan(void);
+uint8_t  Key_GetReleaseKey(void);
 
 #endif
